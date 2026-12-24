@@ -13,6 +13,12 @@ Status: `w repo` (jest w `skills/`), `do przeniesienia` (jest w innym projekcie 
 | `tdd` | najpierw test, potem kod | `mattpocock/skills` @ `688f28b`, MIT | w repo |
 | `find-skills` | szukanie skilli | `vercel-labs/skills` @ `cf40f6e`, MIT | w repo |
 
+## Własne
+
+| Skill | Po co | Źródło i wersja do przyjęcia | Status |
+| --- | --- | --- | --- |
+| `motion-graphics` | animacje i filmy robione kodem, dobór narzędzi | własny; na podstawie filmu [I Gave Claude 7 GitHub Repos](https://www.youtube.com/watch?v=TxjjdO4gG_M) (Cash Kali) i dokumentacji narzędzi | w repo |
+
 ## Dalsze z projektów
 
 | Skill | Po co | Źródło i wersja do przyjęcia | Status |
