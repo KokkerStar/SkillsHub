@@ -14,6 +14,7 @@ Jedno miejsce na reużywalne skille, workflowy i szablony, z którego Dawid inst
 | T02 | `templates/project/`: `AGENTS.md`, `CLAUDE.md`, `PLAN.md`, specyfikacja, szablon PR | pomysł |
 | T03 | dalsze skille z projektów (lista w `docs/CATALOG.md`) | pomysł |
 | T04 | własny skill `local-first-storage` (IndexedDB, kopia JSON) z wzorców Capital i Learnter | pomysł |
+| [T05](docs/tasks/T05-motion-graphics.md) | własny skill `motion-graphics`: animacje i filmy robione kodem | `proposed` |
 
 ## Decyzje
 
