@@ -1,6 +1,6 @@
 # T01: Bazowe skille i pakiet przekazania
 
-**Status:** `proposed`
+**Status:** `done`
 
 ## Cel
 
